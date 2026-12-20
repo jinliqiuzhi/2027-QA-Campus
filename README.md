@@ -1,8 +1,8 @@
 # 2027 测试校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的测试方向的校招岗位，共 49 个，每天自动更新。
+最近 30 天企业官网新发布的测试方向的校招岗位，共 46 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_qa_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,11 +50,11 @@
 
 ## 目录
 
-- [测试开发](#测试开发)（19）
-- [软件测试](#软件测试)（6）
+- [测试开发](#测试开发)（18）
 - [测试工程师](#测试工程师)（6）
-- [自动化测试](#自动化测试)（5）
+- [软件测试](#软件测试)（5）
 - [功能测试](#功能测试)（5）
+- [自动化测试](#自动化测试)（4）
 - [硬件测试](#硬件测试)（2）
 - [渗透测试](#渗透测试)（2）
 - [性能测试](#性能测试)（1）
@@ -82,18 +82,6 @@
 | 经纬恒润 | 自动驾驶闭环仿真与评测工程师（初级 / 研发助理） | 天津 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1182979.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
 | 精智达 | 27届-AE工程师（上海） | 上海 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1178823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
 | 河南汇融国际猎头 | 软件测试开发OD岗（外包岗位） | 深圳、东莞、上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169031.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
-| 移远通信 | 27届校招-助理测试开发工程师 | — | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161130.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
-
-## 软件测试
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 软通动力 | 【27届】终端软件测试工程师 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
-| 零跑汽车 | 校招-智驾台架测试工程师（底软）(J17994) | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
-| 七十迈 | 初级软件测试工程师 | 武汉 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
-| 北汽集团 | 软件测试工程师(J14523) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179029.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
-| 移远通信 | 27届校招-助理软件测试工程师（农业） | 合肥 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172879.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
-| 卡斯柯信号 | 测试开发工程师 | 北京、上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
 
 ## 测试工程师
 
@@ -106,15 +94,15 @@
 | 国金证券 | 公司直属-信息技术部-AI测试工程师-2027届(J16692) | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166217.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 上海航天设备制造总厂 | 测发设计师（2027届）(J11604) | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165641.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
-## 自动化测试
+## 软件测试
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 广州虹科电子科技 | 自动驾驶工程师(J10252) | 上海、苏州、广州 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212220.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
-| 博世 | 辅助驾驶自动化测试工程师(27届校招)_BCSC | 无锡 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
-| 芯耀辉 | 【2027届校招】版本发布工程师（芯片_IP） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199748.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
-| 零跑汽车 | 校招-智能车控测试工程师方向(验收)(J17997) | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190084.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
-| 大众汽车投资 | SW Automation (Campus) | 合肥 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161174.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
+| 软通动力 | 【27届】终端软件测试工程师 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
+| 零跑汽车 | 校招-智驾台架测试工程师（底软）(J17994) | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
+| 七十迈 | 初级软件测试工程师 | 武汉 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
+| 北汽集团 | 软件测试工程师(J14523) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179029.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
+| 移远通信 | 27届校招-助理软件测试工程师（农业） | 合肥 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172879.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95) |
 
 ## 功能测试
 
@@ -125,6 +113,15 @@
 | 零跑汽车 | 校招-智能座舱测试工程师（验收）(J17998) | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190082.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 潮宏基 | 测试工程师 | 汕头 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183787.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 江药集团 | 测试工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162707.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
+
+## 自动化测试
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 广州虹科电子科技 | 自动驾驶工程师(J10252) | 上海、苏州、广州 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212220.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
+| 博世 | 辅助驾驶自动化测试工程师(27届校招)_BCSC | 无锡 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
+| 芯耀辉 | 【2027届校招】版本发布工程师（芯片_IP） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199748.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
+| 零跑汽车 | 校招-智能车控测试工程师方向(验收)(J17997) | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190084.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
 
 ## 硬件测试
 
