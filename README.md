@@ -1,8 +1,8 @@
 # 2027 测试校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的测试方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **45** 个，每天自动更新。
+最近 30 天企业官网新发布的测试方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **46** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>45</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_campus">锦鲤求职 · 测试校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>46</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_campus">锦鲤求职 · 测试校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_campus">
@@ -36,9 +36,9 @@
 - [功能测试](#功能测试)（5）
 - [自动化测试](#自动化测试)（4）
 - [硬件测试](#硬件测试)（2）
+- [游戏测试](#游戏测试)（1）
 - [性能测试](#性能测试)（1）
-- [测试经理](#测试经理)（1）
-- [其他](#其他)（3）
+- [其他](#其他)（4）
 
 ## 测试开发
 
@@ -110,17 +110,17 @@
 | **软通动力** | **[【27届】服务器测试工程师](https://jinliqiuzhi.com/jobs/1216298.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 北京 | 2026-12-18 | — |
 | **字节跳动** | **[AI自动化测试工程师（存算与AI） - 芯片研发](https://jinliqiuzhi.com/jobs/1206537.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 杭州、北京、上海 | 2026-12-14 | — |
 
+## 游戏测试
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **多比特信息** | **[游戏测试工程师-校招](https://jinliqiuzhi.com/jobs/1219061.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95)** | 武汉 | 2026-12-21 | — |
+
 ## 性能测试
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **软通动力** | **[【27届】软件方案CSD （Customer Support Division）](https://jinliqiuzhi.com/jobs/1212520.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)** | 北京 | 2026-12-16 | — |
-
-## 测试经理
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **广州虹科电子科技** | **[汽车测试技术研发专家(J10072)](https://jinliqiuzhi.com/jobs/1180422.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E7%BB%8F%E7%90%86)** | 上海、苏州、广州 | 2026-11-30 | — |
 
 ## 其他
 
@@ -128,6 +128,7 @@
 |---|---|---|---|---|
 | **小鹏汽车** | **[【27届校招】质量运营培训生（软件质量管理）](https://jinliqiuzhi.com/jobs/1168747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=other)** | 广州 | 2026-11-24 | — |
 | **深圳市科皓信息技术** | **[测试工程师](https://jinliqiuzhi.com/jobs/1163491.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=other)** | 南昌 | 2026-11-23 | — |
+| **广州虹科电子科技** | **[汽车测试技术研发专家(J10072)](https://jinliqiuzhi.com/jobs/1180422.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E7%BB%8F%E7%90%86)** | 上海、苏州、广州 | 2026-11-30 | — |
 | **赛力斯集团** | **[集团职能总部-产品网络安全测试工程师【2027届校招】(J21349)](https://jinliqiuzhi.com/jobs/1166227.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95)** | 重庆 | 2026-11-23 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
