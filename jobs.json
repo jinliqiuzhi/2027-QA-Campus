@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1222965,
+      "title": "测试系统开发(航天院所）",
+      "company": "中国航天空气动力技术研究院",
+      "brand": "中国航天空气动力技术研究院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2pbuic2O6jCo1hWgW1QvDGW.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232659892886837502",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械电子工程",
+        "测控技术与仪器",
+        "电子信息类",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电气工程、自动化、电磁兼容、电子信息、测控技术与仪器、机械电子工程相关专业毕业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "具备相关实习经验或科研经历优先",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-23T01:06:12",
+      "first_seen_at": "2026-12-23T20:54:23.574397",
+      "last_seen_at": "2026-12-23T20:55:44.470531"
+    },
     {
       "id": 1219061,
       "title": "游戏测试工程师-校招",
@@ -52,7 +104,7 @@
       ],
       "posted_at": "2026-12-21T07:20:35",
       "first_seen_at": "2026-12-21T21:04:32.915411",
-      "last_seen_at": "2026-12-22T20:57:59.480510"
+      "last_seen_at": "2026-12-23T20:53:27.697658"
     },
     {
       "id": 1216298,
@@ -121,7 +173,7 @@
       ],
       "posted_at": "2026-12-18T03:25:26",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-22T20:58:23.501003"
+      "last_seen_at": "2026-12-23T19:43:00.233719"
     },
     {
       "id": 1216296,
@@ -186,7 +238,7 @@
       ],
       "posted_at": "2026-12-18T03:25:16",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-22T20:58:23.501003"
+      "last_seen_at": "2026-12-23T19:43:00.233719"
     },
     {
       "id": 1216294,
@@ -244,7 +296,7 @@
       ],
       "posted_at": "2026-12-18T03:24:39",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-22T20:58:23.501003"
+      "last_seen_at": "2026-12-23T19:43:00.233719"
     },
     {
       "id": 1216028,
@@ -326,7 +378,7 @@
       ],
       "posted_at": "2026-12-17T22:58:25",
       "first_seen_at": "2026-12-18T20:31:05.181959",
-      "last_seen_at": "2026-12-22T20:39:06.793690"
+      "last_seen_at": "2026-12-23T19:06:57.285485"
     },
     {
       "id": 1212520,
@@ -390,7 +442,7 @@
       ],
       "posted_at": "2026-12-16T09:47:51",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-22T20:58:23.501003"
+      "last_seen_at": "2026-12-23T19:43:00.233719"
     },
     {
       "id": 1211390,
@@ -477,7 +529,7 @@
       ],
       "posted_at": "2026-12-16T06:25:25",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1211177,
@@ -567,7 +619,7 @@
       ],
       "posted_at": "2026-12-16T06:25:25",
       "first_seen_at": "2026-12-16T19:06:06.478424",
-      "last_seen_at": "2026-12-22T19:06:34.153735"
+      "last_seen_at": "2026-12-23T19:07:46.764536"
     },
     {
       "id": 1211391,
@@ -633,7 +685,7 @@
       ],
       "posted_at": "2026-12-16T06:23:26",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1211178,
@@ -702,7 +754,7 @@
       ],
       "posted_at": "2026-12-16T06:23:26",
       "first_seen_at": "2026-12-16T19:06:06.478424",
-      "last_seen_at": "2026-12-22T19:06:34.153735"
+      "last_seen_at": "2026-12-23T19:07:46.764536"
     },
     {
       "id": 1212839,
@@ -783,7 +835,7 @@
       ],
       "posted_at": "2026-12-16T05:09:00",
       "first_seen_at": "2026-12-16T21:22:37.958356",
-      "last_seen_at": "2026-12-22T21:30:48.793241"
+      "last_seen_at": "2026-12-23T21:38:09.527896"
     },
     {
       "id": 1212220,
@@ -864,7 +916,7 @@
       ],
       "posted_at": "2026-12-16T05:08:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1206537,
@@ -946,7 +998,7 @@
       ],
       "posted_at": "2026-12-13T23:33:33.411000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1205702,
@@ -1004,7 +1056,7 @@
       ],
       "posted_at": "2026-12-10T05:58:49",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1206287,
@@ -1072,7 +1124,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-14T19:05:51.039200",
-      "last_seen_at": "2026-12-22T19:06:34.153735"
+      "last_seen_at": "2026-12-23T19:07:46.764536"
     },
     {
       "id": 1199317,
@@ -1124,71 +1176,7 @@
       "skills": [],
       "posted_at": "2026-12-09T11:26:30",
       "first_seen_at": "2026-12-09T19:29:31.166301",
-      "last_seen_at": "2026-12-22T19:29:02.037878"
-    },
-    {
-      "id": 1199015,
-      "title": "辅助驾驶自动化测试工程师(27届校招)_BCSC",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29CidR1tdvop43qyFD2HwlQC.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/73873#/job/77376c8b-ee1c-4329-8fb4-b9ffd5c8c482",
-      "status": "open",
-      "cities": [
-        "无锡"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "无锡"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "自动化测试",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "车辆工程",
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "辅助驾驶自动化测试工程师(27届校招)\n本科及以上学历，计算机、软件工程、电子信息、自动化、通信、车辆工程等相关专业应届毕业生。",
-      "major_requirement": "计算机、软件工程、电子信息、自动化、通信、车辆工程等相关专业应届毕业生",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C/C++",
-        "Python",
-        "软件测试基本理论",
-        "软件开发和测试流程",
-        "英文技术文档阅读"
-      ],
-      "posted_at": "2026-12-09T06:33:13",
-      "first_seen_at": "2026-12-09T19:14:42.344183",
-      "last_seen_at": "2026-12-22T19:08:15.790135"
+      "last_seen_at": "2026-12-23T19:29:08.176814"
     },
     {
       "id": 1199289,
@@ -1250,7 +1238,7 @@
       ],
       "posted_at": "2026-12-09T03:56:37",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-22T19:22:44.625343"
+      "last_seen_at": "2026-12-23T19:22:56.592288"
     },
     {
       "id": 1200673,
@@ -1315,7 +1303,7 @@
       ],
       "posted_at": "2026-12-09T02:17:33",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-22T20:21:27.917643"
+      "last_seen_at": "2026-12-23T20:38:48.806930"
     },
     {
       "id": 1199759,
@@ -1374,7 +1362,7 @@
       ],
       "posted_at": "2026-12-08T19:12:56.474000",
       "first_seen_at": "2026-12-09T19:50:40.271704",
-      "last_seen_at": "2026-12-22T19:36:14.319143"
+      "last_seen_at": "2026-12-23T19:36:19.625177"
     },
     {
       "id": 1199748,
@@ -1433,7 +1421,7 @@
       ],
       "posted_at": "2026-12-08T19:12:56.474000",
       "first_seen_at": "2026-12-09T19:50:25.927195",
-      "last_seen_at": "2026-12-22T19:35:50.830649"
+      "last_seen_at": "2026-12-23T19:35:56.538501"
     },
     {
       "id": 1196304,
@@ -1502,7 +1490,7 @@
       ],
       "posted_at": "2026-12-07T10:49:50",
       "first_seen_at": "2026-12-07T21:28:19.313883",
-      "last_seen_at": "2026-12-22T19:45:01.073871"
+      "last_seen_at": "2026-12-23T19:45:01.023696"
     },
     {
       "id": 1194856,
@@ -1565,7 +1553,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-22T19:36:51.836222"
+      "last_seen_at": "2026-12-23T19:35:04.960996"
     },
     {
       "id": 1192202,
@@ -1620,7 +1608,7 @@
       ],
       "posted_at": "2026-12-03T23:45:37.055000",
       "first_seen_at": "2026-12-04T19:35:26.715836",
-      "last_seen_at": "2026-12-22T19:23:53.225550"
+      "last_seen_at": "2026-12-23T19:25:55.235015"
     },
     {
       "id": 1192160,
@@ -1676,7 +1664,7 @@
       ],
       "posted_at": "2026-12-03T23:45:37.055000",
       "first_seen_at": "2026-12-04T19:33:08.633062",
-      "last_seen_at": "2026-12-22T19:23:02.636438"
+      "last_seen_at": "2026-12-23T19:25:01.484339"
     },
     {
       "id": 1190078,
@@ -1734,7 +1722,7 @@
       ],
       "posted_at": "2026-12-03T10:05:03",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1190082,
@@ -1799,7 +1787,7 @@
       ],
       "posted_at": "2026-12-03T09:58:37",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1190084,
@@ -1861,7 +1849,7 @@
       ],
       "posted_at": "2026-12-03T09:55:26",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1190086,
@@ -1929,7 +1917,7 @@
       ],
       "posted_at": "2026-12-03T09:44:30",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-22T21:36:23.388913"
+      "last_seen_at": "2026-12-23T21:38:23.148005"
     },
     {
       "id": 1186209,
@@ -1997,7 +1985,7 @@
       ],
       "posted_at": "2026-12-01T18:15:39.251000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-22T19:25:13.730560"
+      "last_seen_at": "2026-12-23T19:27:11.991799"
     },
     {
       "id": 1185675,
@@ -2052,68 +2040,7 @@
       ],
       "posted_at": "2026-12-01T17:35:31.632000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
-    },
-    {
-      "id": 1183742,
-      "title": "初级软件测试工程师",
-      "company": "七十迈",
-      "brand": "七十迈",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42w38qZesv24gw0Zr39DJxO.png",
-      "company_tags": [],
-      "url": "https://70mai.zhiye.com/campus/detail?jobAdId=b888d12f-724a-415d-b089-2994827dbaf8",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "软件测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，计算机、软件工程、电子信息、通信工程、自动化等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算机基础知识",
-        "操作系统、计算机网络及软件工程相关知识",
-        "编程语言，如Python、C/C++、Java等",
-        "编程及调试能力",
-        "软件测试的基本理论、方法及流程",
-        "问题分析能力"
-      ],
-      "posted_at": "2026-11-30T17:39:01",
-      "first_seen_at": "2026-11-30T23:14:53.667692",
-      "last_seen_at": "2026-12-22T20:09:05.511357"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1180422,
@@ -2195,7 +2122,7 @@
       ],
       "posted_at": "2026-11-30T15:55:31",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1182979,
@@ -2257,7 +2184,7 @@
       ],
       "posted_at": "2026-11-30T11:08:14",
       "first_seen_at": "2026-11-30T21:23:31.259346",
-      "last_seen_at": "2026-12-22T19:44:44.025985"
+      "last_seen_at": "2026-12-23T19:44:44.162629"
     },
     {
       "id": 1183787,
@@ -2310,7 +2237,7 @@
       ],
       "posted_at": "2026-11-30T09:05:51",
       "first_seen_at": "2026-11-30T23:18:27.442073",
-      "last_seen_at": "2026-12-22T20:39:40.720685"
+      "last_seen_at": "2026-12-23T20:57:38.980627"
     },
     {
       "id": 1179029,
@@ -2370,7 +2297,7 @@
       ],
       "posted_at": "2026-11-27T18:43:13",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-22T20:09:29.736801"
+      "last_seen_at": "2026-12-23T20:26:39.444094"
     },
     {
       "id": 1178823,
@@ -2440,7 +2367,7 @@
       ],
       "posted_at": "2026-11-27T17:11:34",
       "first_seen_at": "2026-11-27T21:37:09.485931",
-      "last_seen_at": "2026-12-22T20:23:06.359100"
+      "last_seen_at": "2026-12-23T20:17:02.680093"
     },
     {
       "id": 1176407,
@@ -2501,7 +2428,7 @@
       ],
       "posted_at": "2026-11-26T11:35:50",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-22T22:08:48.329560"
+      "last_seen_at": "2026-12-23T22:08:51.266244"
     },
     {
       "id": 1172879,
@@ -2562,213 +2489,7 @@
       ],
       "posted_at": "2026-11-25T14:11:59",
       "first_seen_at": "2026-11-25T21:30:19.220743",
-      "last_seen_at": "2026-12-22T20:01:33.217130"
-    },
-    {
-      "id": 1168747,
-      "title": "【27届校招】质量运营培训生（软件质量管理）",
-      "company": "小鹏汽车",
-      "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7711685724391180571/detail",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "车辆工程",
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "【27届校招】质量运营培训生（软件质量管理）\n学历专业： 2027届本科及以上学历，软件工程、计算机科学与技术、电子信息、自动化、通信工程、车辆工程等相关专业。",
-      "major_requirement": "学历专业： 2027届本科及以上学历，软件工程、计算机科学与技术、电子信息、自动化、通信工程、车辆工程等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "软件工程基础知识",
-        "软件开发生命周期",
-        "需求分析",
-        "架构设计",
-        "编码实现",
-        "软件测试",
-        "集成验证",
-        "版本发布",
-        "ASPICE、CMMI、ISO 26262、ISO/IEC 12207 等软件研发及质量管理相关标准",
-        "软件 V 模型及过程能力评估方法",
-        "质量管理基本方法",
-        "流程梳理",
-        "过程审核",
-        "问题分析",
-        "根因分析",
-        "持续改进",
-        "Office 办公软件",
-        "数据分析",
-        "文档编写",
-        "英语读写能力",
-        "英文沟通能力"
-      ],
-      "posted_at": "2026-11-24T10:45:48.886000",
-      "first_seen_at": "2026-11-24T20:42:55.433255",
-      "last_seen_at": "2026-12-22T19:35:59.953670"
-    },
-    {
-      "id": 1169031,
-      "title": "软件测试开发OD岗（外包岗位）",
-      "company": "河南汇融国际猎头有限公司",
-      "brand": "河南汇融国际猎头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dAo7B1LA0V5477b014DBOg9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228497245345942673",
-      "status": "open",
-      "cities": [
-        "深圳",
-        "东莞",
-        "上海",
-        "西安",
-        "成都",
-        "武汉",
-        "杭州",
-        "苏州",
-        "南京",
-        "北京",
-        "长沙",
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "东莞"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        },
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        },
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        },
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        },
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试开发",
-      "education_min": "bachelor",
-      "years_min": 1,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": "学历：国家统招本科及以上25/26届毕业生，学信网可查；不接受专升本、非正规渠道学历、在读博士 / 第二学位。",
-      "major_requirement": "仅限理工科类，计算机相关专业优先。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "1_3",
-      "experience_requirement": "具备至少一年全职工作经历（以社保缴纳记录为依据）",
-      "graduation_years": [
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C、C++、Python 至少一门编程语言",
-        "数据结构、基础算法相关知识",
-        "Linux 操作系统",
-        "计算机网络、操作系统、数据库等计算机基础理论"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T21:25:01.101768",
-      "last_seen_at": "2026-12-22T19:15:25.216840"
+      "last_seen_at": "2026-12-23T20:01:07.892966"
     }
   ]
 }
