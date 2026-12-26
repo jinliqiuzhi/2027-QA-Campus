@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的测试方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **36** 个，每天自动更新。
 
-最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -68,8 +68,8 @@
 |---|---|---|---|---|
 | **中电联合创新研究院** | **[系统验证工程师（适配验证方向）](https://jinliqiuzhi.com/jobs/1211391.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-16 | — |
 | ↳ | **[系统验证工程师（适配验证方向）](https://jinliqiuzhi.com/jobs/1211178.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-16 | — |
+| **上海振华重工** | **[2027届校招科技研发岗（博士）(J49492)](https://jinliqiuzhi.com/jobs/1200673.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-09 | — |
 | **经纬恒润** | **[产品测试工程师-campus-2027](https://jinliqiuzhi.com/jobs/1196304.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、天津 | 2026-12-07 | — |
-| **齐物科技** | **[测试工程师](https://jinliqiuzhi.com/jobs/1176407.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-11-26 | — |
 
 ## 功能测试
 
