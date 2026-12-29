@@ -1,8 +1,8 @@
 # 2027 测试校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的测试方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **34** 个，每天自动更新。
+最近 30 天企业官网新发布的测试方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **35** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>34</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_campus">锦鲤求职 · 测试校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>35</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_campus">锦鲤求职 · 测试校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_campus">
@@ -31,7 +31,7 @@
 ## 目录
 
 - [测试开发](#测试开发)（16）
-- [测试工程师](#测试工程师)（4）
+- [测试工程师](#测试工程师)（5）
 - [功能测试](#功能测试)（4）
 - [自动化测试](#自动化测试)（3）
 - [硬件测试](#硬件测试)（2）
@@ -65,6 +65,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **上海振华重工** | **[2027届校招研究总院实验室机器人系统测试工程师（DDS方向）(J49626)](https://jinliqiuzhi.com/jobs/1228135.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-28 | — |
 | **中电联合创新研究院** | **[系统验证工程师（适配验证方向）](https://jinliqiuzhi.com/jobs/1211391.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-16 | — |
 | ↳ | **[系统验证工程师（适配验证方向）](https://jinliqiuzhi.com/jobs/1211178.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-16 | — |
 | **上海振华重工** | **[2027届校招科技研发岗（博士）(J49492)](https://jinliqiuzhi.com/jobs/1200673.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_campus&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-09 | — |

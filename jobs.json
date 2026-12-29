@@ -1,7 +1,71 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1228135,
+      "title": "2027届校招研究总院实验室机器人系统测试工程师（DDS方向）(J49626)",
+      "company": "上海振华重工（集团）股份有限公司",
+      "brand": "上海振华重工",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://ccccltd.zhiye.com/campus/detail?jobAdId=5ce216b7-9ceb-423d-acb7-b7401151ff6d",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "自动化",
+        "机器人工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届校招研究总院实验室机器人系统测试工程师（DDS方向）(J49626)",
+      "major_requirement": "机器人工程、自动化、计算机、电子工程等相关专业本科及以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "拥有机器人、自动驾驶系统或复杂嵌入式系统的测试经验。",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "ROS/CyberRT/DDS等机器人或自动驾驶框架的通信机制和基本原理",
+        "Linux/Ubuntu操作系统及环境下的开发部署和命令操作",
+        "Python/C++/Shell等至少一种脚本语言",
+        "自动化测试脚本开发能力",
+        "软硬件和传感器基础知识",
+        "机器人的控制算法和感知系统",
+        "常用仪器（如示波器、万用表）"
+      ],
+      "posted_at": "2026-12-28T09:47:51",
+      "first_seen_at": "2026-12-28T20:27:24.419108",
+      "last_seen_at": "2026-12-28T20:28:45.676914"
+    },
     {
       "id": 1222965,
       "title": "测试系统开发(航天院所）",
@@ -52,7 +116,7 @@
       "skills": [],
       "posted_at": "2026-12-23T01:06:12",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1219061,
@@ -104,14 +168,14 @@
       ],
       "posted_at": "2026-12-21T07:20:35",
       "first_seen_at": "2026-12-21T21:04:32.915411",
-      "last_seen_at": "2026-12-27T23:33:58.276462"
+      "last_seen_at": "2026-12-28T21:01:36.757828"
     },
     {
       "id": 1216298,
       "title": "【27届】服务器测试工程师",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -173,14 +237,14 @@
       ],
       "posted_at": "2026-12-18T03:25:26",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1216296,
       "title": "【27届】Diag开发工程师",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -238,14 +302,14 @@
       ],
       "posted_at": "2026-12-18T03:25:16",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1216294,
       "title": "【27届】终端软件测试工程师",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -296,7 +360,7 @@
       ],
       "posted_at": "2026-12-18T03:24:39",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1216028,
@@ -378,14 +442,14 @@
       ],
       "posted_at": "2026-12-17T22:58:25",
       "first_seen_at": "2026-12-18T20:31:05.181959",
-      "last_seen_at": "2026-12-27T21:02:24.295977"
+      "last_seen_at": "2026-12-28T20:25:15.409927"
     },
     {
       "id": 1212520,
       "title": "【27届】软件方案CSD （Customer Support Division）",
       "company": "软通动力",
       "brand": "软通动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGkiisLg7o39aBV83S2NMc.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -442,7 +506,7 @@
       ],
       "posted_at": "2026-12-16T09:47:51",
       "first_seen_at": "2026-12-16T20:54:19.691064",
-      "last_seen_at": "2026-12-27T21:02:23.541086"
+      "last_seen_at": "2026-12-28T21:00:25.063833"
     },
     {
       "id": 1211390,
@@ -529,7 +593,7 @@
       ],
       "posted_at": "2026-12-16T06:25:25",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1211177,
@@ -619,7 +683,7 @@
       ],
       "posted_at": "2026-12-16T06:25:25",
       "first_seen_at": "2026-12-16T19:06:06.478424",
-      "last_seen_at": "2026-12-27T19:08:51.227795"
+      "last_seen_at": "2026-12-28T19:09:05.005356"
     },
     {
       "id": 1211391,
@@ -685,7 +749,7 @@
       ],
       "posted_at": "2026-12-16T06:23:26",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1211178,
@@ -754,7 +818,7 @@
       ],
       "posted_at": "2026-12-16T06:23:26",
       "first_seen_at": "2026-12-16T19:06:06.478424",
-      "last_seen_at": "2026-12-27T19:08:51.227795"
+      "last_seen_at": "2026-12-28T19:09:05.005356"
     },
     {
       "id": 1212839,
@@ -835,7 +899,7 @@
       ],
       "posted_at": "2026-12-16T05:09:00",
       "first_seen_at": "2026-12-16T21:22:37.958356",
-      "last_seen_at": "2026-12-27T21:27:06.096208"
+      "last_seen_at": "2026-12-28T21:39:03.871319"
     },
     {
       "id": 1212220,
@@ -916,7 +980,7 @@
       ],
       "posted_at": "2026-12-16T05:08:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1206537,
@@ -998,7 +1062,7 @@
       ],
       "posted_at": "2026-12-13T23:33:33.411000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1205702,
@@ -1056,7 +1120,7 @@
       ],
       "posted_at": "2026-12-10T05:58:49",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1206287,
@@ -1124,14 +1188,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-14T19:05:51.039200",
-      "last_seen_at": "2026-12-27T19:08:51.227795"
+      "last_seen_at": "2026-12-28T19:09:05.005356"
     },
     {
       "id": 1199317,
       "title": "电芯仿真软件工具开发技术员（测试/推广方向）",
       "company": "宁德时代新能源科技股份有限公司",
       "brand": "宁德时代新能源科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Fw8SO13urcF11M9sB3Qfmo7.png",
       "company_tags": [
         "listed"
       ],
@@ -1176,7 +1240,7 @@
       "skills": [],
       "posted_at": "2026-12-09T11:26:30",
       "first_seen_at": "2026-12-09T19:29:31.166301",
-      "last_seen_at": "2026-12-27T20:12:18.157389"
+      "last_seen_at": "2026-12-28T19:35:40.185014"
     },
     {
       "id": 1199289,
@@ -1238,7 +1302,7 @@
       ],
       "posted_at": "2026-12-09T03:56:37",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-27T19:24:30.375227"
+      "last_seen_at": "2026-12-28T19:24:51.086418"
     },
     {
       "id": 1200673,
@@ -1302,7 +1366,7 @@
       ],
       "posted_at": "2026-12-09T02:17:33",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-27T19:57:28.483129"
+      "last_seen_at": "2026-12-28T20:27:24.419108"
     },
     {
       "id": 1199759,
@@ -1361,7 +1425,7 @@
       ],
       "posted_at": "2026-12-08T19:12:56.474000",
       "first_seen_at": "2026-12-09T19:50:40.271704",
-      "last_seen_at": "2026-12-27T19:38:01.241541"
+      "last_seen_at": "2026-12-28T19:36:26.418389"
     },
     {
       "id": 1199748,
@@ -1420,7 +1484,7 @@
       ],
       "posted_at": "2026-12-08T19:12:56.474000",
       "first_seen_at": "2026-12-09T19:50:25.927195",
-      "last_seen_at": "2026-12-27T19:37:39.323682"
+      "last_seen_at": "2026-12-28T19:36:00.319663"
     },
     {
       "id": 1196304,
@@ -1489,7 +1553,7 @@
       ],
       "posted_at": "2026-12-07T10:49:50",
       "first_seen_at": "2026-12-07T21:28:19.313883",
-      "last_seen_at": "2026-12-27T20:30:17.441838"
+      "last_seen_at": "2026-12-28T19:44:25.808852"
     },
     {
       "id": 1194856,
@@ -1552,7 +1616,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-27T19:24:56.427369"
+      "last_seen_at": "2026-12-28T19:29:04.576997"
     },
     {
       "id": 1192202,
@@ -1607,7 +1671,7 @@
       ],
       "posted_at": "2026-12-03T23:45:37.055000",
       "first_seen_at": "2026-12-04T19:35:26.715836",
-      "last_seen_at": "2026-12-27T19:27:41.457544"
+      "last_seen_at": "2026-12-28T19:25:51.929785"
     },
     {
       "id": 1192160,
@@ -1663,7 +1727,7 @@
       ],
       "posted_at": "2026-12-03T23:45:37.055000",
       "first_seen_at": "2026-12-04T19:33:08.633062",
-      "last_seen_at": "2026-12-27T19:26:48.819040"
+      "last_seen_at": "2026-12-28T19:24:57.228070"
     },
     {
       "id": 1190078,
@@ -1721,7 +1785,7 @@
       ],
       "posted_at": "2026-12-03T10:05:03",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1190082,
@@ -1786,7 +1850,7 @@
       ],
       "posted_at": "2026-12-03T09:58:37",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1190084,
@@ -1848,7 +1912,7 @@
       ],
       "posted_at": "2026-12-03T09:55:26",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1190086,
@@ -1916,14 +1980,14 @@
       ],
       "posted_at": "2026-12-03T09:44:30",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1186209,
       "title": "RISC-V性能/系统验证工程师",
       "company": "北电数智",
       "brand": "北电数智",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4Dx9MJ1ji8vd2gGYyQ12YEjK.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -1984,7 +2048,7 @@
       ],
       "posted_at": "2026-12-01T18:15:39.251000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-27T19:28:56.948498"
+      "last_seen_at": "2026-12-28T19:27:12.310355"
     },
     {
       "id": 1185675,
@@ -2039,7 +2103,7 @@
       ],
       "posted_at": "2026-12-01T17:35:31.632000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-27T19:24:03.911465"
+      "last_seen_at": "2026-12-28T19:21:39.055812"
     },
     {
       "id": 1180422,
@@ -2121,7 +2185,7 @@
       ],
       "posted_at": "2026-11-30T15:55:31",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1182979,
@@ -2183,7 +2247,7 @@
       ],
       "posted_at": "2026-11-30T11:08:14",
       "first_seen_at": "2026-11-30T21:23:31.259346",
-      "last_seen_at": "2026-12-27T20:29:59.896648"
+      "last_seen_at": "2026-12-28T19:44:06.667591"
     },
     {
       "id": 1183787,
@@ -2236,7 +2300,7 @@
       ],
       "posted_at": "2026-11-30T09:05:51",
       "first_seen_at": "2026-11-30T23:18:27.442073",
-      "last_seen_at": "2026-12-27T20:18:11.734461"
+      "last_seen_at": "2026-12-28T20:45:46.483095"
     }
   ]
 }
